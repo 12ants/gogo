@@ -1,0 +1,5 @@
+{
+  "name": "gogo",
+  "description": "A 3D delivery game where players race to pick up and deliver packages for earnings.",
+  "requestFramePermissions": []
+}
